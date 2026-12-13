@@ -1,0 +1,7 @@
+{
+  "name": "weather-context",
+  "owner": { "name": "weather-context" },
+  "plugins": [
+    { "name": "weather-context", "source": "./plugins/weather-context", "description": "A weather theme that follows your context window: sunny under 60%, cloudy from 60%, rainy above 90%." }
+  ]
+}

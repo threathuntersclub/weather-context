@@ -1,0 +1,1 @@
+{ "name": "weather-context", "version": "0.1.0", "description": "A weather theme that follows your context window: sunny under 60%, cloudy from 60%, rainy above 90%." }
