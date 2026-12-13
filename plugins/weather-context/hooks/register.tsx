@@ -254,6 +254,7 @@ const LOOKS: Record<Weather, ThemeSetArgs> = {
 const PROBLEMS = [...sunny.problems, ...cloudy.problems, ...rainy.problems]
 
 let current: Weather | undefined
+// Set to a weather to preview it; undefined follows context usage.
 let forced: Weather | undefined
 
 async function refresh($: EngineInterface): Promise<void> {
